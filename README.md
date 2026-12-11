@@ -1,6 +1,6 @@
 # 👋🏻 Hi, I'm Maximiliano Sánchez
 
-**Full Stack Software Developer** from Paraguay 🇵🇾  
+**Software Developer** from Paraguay 🇵🇾  
 I build scalable, maintainable applications and turn complex problems into clean code. I specialize in **Django** and **React** applications.
 
 ## What I'm up to
